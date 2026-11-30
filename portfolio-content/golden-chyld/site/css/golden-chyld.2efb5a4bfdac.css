@@ -1,0 +1,138 @@
+.gc-project {
+  scroll-margin-top: 6rem;
+}
+
+.gc-stage {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+  background: #24211d;
+}
+
+.gc-stage .gc-campaign {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 38%;
+}
+
+.gc-stage .gc-logo {
+  position: absolute;
+  inset: auto auto 1rem 1rem;
+  width: clamp(3rem, 8vw, 4.25rem);
+  height: auto;
+  border: 1px solid #fff7;
+}
+
+.gc-project .gc-stage::after {
+  content: none;
+}
+
+.page-projects .gc-project {
+  background: #171715;
+  border-color: #544f41;
+}
+
+.page-projects .gc-project:hover,
+.page-projects .gc-project:focus-within {
+  border-color: #d5ba7e;
+}
+
+.gc-project .project-card-copy .eyebrow,
+.gc-case .gc-opening .eyebrow {
+  color: #e2c793;
+  font-size: .875rem;
+  letter-spacing: .07em;
+}
+
+.gc-project .project-card-copy > p:not(.eyebrow) {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.gc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.4rem;
+  align-items: center;
+}
+
+.gc-project .gc-actions {
+  margin-top: auto;
+}
+
+.gc-primary,
+.gc-text {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.gc-primary {
+  padding: .55rem 1rem;
+  border-radius: .3rem;
+  color: #191611;
+  background: #f1e5ce;
+}
+
+.gc-primary:hover {
+  background: #fff5df;
+}
+
+.gc-text {
+  color: #ead2a7;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.gc-case a:focus-visible,
+.gc-project a:focus-visible {
+  outline: 3px solid #f0d28e;
+  outline-offset: 3px;
+}
+
+.gc-project .gc-stage:focus-visible {
+  outline-offset: -4px;
+}
+
+.gc-case .gc-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 1.1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.gc-opening h1 {
+  text-wrap: balance;
+}
+
+.gc-opening .lead {
+  margin: 1rem 0 1.4rem;
+}
+
+.gc-opening .gc-stage {
+  aspect-ratio: 16 / 9;
+  border: 1px solid #5a5144;
+  border-radius: .65rem;
+}
+
+.gc-case .build-note p {
+  max-width: 68ch;
+  font-size: 1rem;
+}
+
+@media (max-width: 760px) {
+  .gc-case .gc-opening {
+    grid-template-columns: 1fr;
+  }
+
+  .gc-project .gc-stage {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}

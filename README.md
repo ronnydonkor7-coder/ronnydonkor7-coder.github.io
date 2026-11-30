@@ -6,6 +6,6 @@ This repository is public. Do not commit credentials, personal records or privat
 
 The portfolio is served by Cloudflare Workers. Deployment configuration is in `wrangler.jsonc`; `worker.js` is the Worker entry point. Use an authorized Cloudflare account for deployment and review the current configuration before releasing changes.
 
-[Security lab write-up](https://ronnydonkor.com/projects/security-lab) · [RAREST FASHION](https://rarestfashionofficial.com/) · [Hosting troubleshooting](TROUBLESHOOTING.md)
+[Golden Chyld Clothing project](portfolio-content/golden-chyld/) · [Security lab write-up](https://ronnydonkor.com/projects/security-lab) · [RAREST FASHION](https://rarestfashionofficial.com/) · [Hosting troubleshooting](TROUBLESHOOTING.md)
 
-RAREST FASHION is a separate website under development.
+Golden Chyld Clothing and RAREST FASHION are separate streetwear storefronts.
