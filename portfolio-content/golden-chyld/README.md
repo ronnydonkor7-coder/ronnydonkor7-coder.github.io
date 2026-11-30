@@ -1,21 +1,22 @@
 # Golden Chyld Clothing
 
-I built the storefront for Jay Faded’s streetwear label in Canton, Ohio. The opening films introduce the brand. The shop gives each look its own page with the photos, garment details, and sizes a shopper needs.
+I designed and built a streetwear storefront around Golden Chyld’s campaign footage. Eleven shots open the homepage, from a cobalt jersey beside a classic car to the Chosen One barbershop shoot. Shoppers can enter the Summer Collection or open the photo gallery from the middle campaign.
 
-[Visit Golden Chyld](https://goldenchyldclothing.com/) · [Read the case study on my portfolio](https://ronnydonkor.com/projects/golden-chyld)
+[Live store](https://goldenchyldclothing.com/) · [Portfolio case study](https://ronnydonkor.com/projects/golden-chyld)
 
-## What I built
+## Design and motion
 
-- A film-led homepage with mobile cuts, still-image fallbacks, and reduced-motion support.
-- A Summer Collection with four looks. Each product page has its own gallery and size selection.
-- Seven campaign galleries and a studio archive of 45 photographs that visitors can filter by subject.
-- A cart with size and quantity selection, accounts with saved bags, and an availability-request flow. The brand confirms stock and pricing before a purchase.
-- A Cloudflare Workers API backed by D1 for accounts, bags, requests, and release-email subscriptions.
+- The opening loops silently in 10.875 seconds. Separate wide and portrait edits keep the clothes in view. Matching first frames cover loading, and reduced-motion settings show a still.
+- Barlow Condensed Black and Instrument Serif shape the campaign headings. The About portrait floats against the red studio background.
+- All Photos gathers 49 photographs. The viewer waits for each image to load before changing the caption and works with a keyboard.
+- Four sold-out Summer Collection looks have dedicated product pages. Visitors can subscribe to hear about future releases.
 
-## Verification
+## Accounts and verification
 
-I built all 29 storefront pages and ran the nine automated tests against a local database. The checks cover the catalog and media, account and bag behavior, availability requests, release subscriptions, stock handling, and video playback on mobile. The checkout shown on the live site accepts availability requests.
+The Cloudflare Workers backend uses D1 for account sessions, carts and release subscriptions. A shopper can confirm their password to sign out on every device. Revoking sessions preserves the saved cart and leaves other customers signed in.
 
-[Summer Collection](https://goldenchyldclothing.com/collections/summer) · [Campaign galleries](https://goldenchyldclothing.com/galleries) · [Studio](https://goldenchyldclothing.com/studio)
+The release builds 30 pages and passes 20 automated tests. The checks cover account separation, repeated password attempts, inventory, subscriptions and mobile video delivery.
 
-The files in [site](site/) are the pages, styles, and credited campaign assets used to feature the project on ronnydonkor.com. The case study is served at `/projects/golden-chyld`.
+[Summer Collection](https://goldenchyldclothing.com/collections/summer) · [All photos](https://goldenchyldclothing.com/galleries) · [About](https://goldenchyldclothing.com/about)
+
+The [site files](site/) contain the public portfolio pages and campaign artwork used in the case study.
